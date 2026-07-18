@@ -17,7 +17,7 @@ func main() {
 	
 	err = csvExport(modList)
 	if err != nil {
-		log.Fatal("csvへの書き出し二失敗したみたいなのです", err)
+		log.Fatal("csvへの書き出しに失敗したみたいなのです", err)
 	}
 
 }
